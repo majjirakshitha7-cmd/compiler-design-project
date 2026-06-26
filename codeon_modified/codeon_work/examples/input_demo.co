@@ -1,0 +1,36 @@
+$ ======================================
+$ input_demo.co - shows how ask works
+$ always use def before ask
+$ ======================================
+
+$ --- string input ---
+def username = "unknown"
+show "Enter your name:"
+ask username
+show "Hello:"
+show username
+
+$ --- number input ---
+def age = 0
+show "Enter your age:"
+ask age
+show "Your age is:"
+show age
+
+$ --- use input in condition ---
+when (age >= 18) {
+    show "You are an adult"
+} otherwise {
+    show "You are not an adult yet"
+}
+
+$ --- use input in calculation ---
+show "Age after 10 years:"
+show age + 10
+
+$ --- number input in a calculation ---
+def num = 0
+show "Enter a number to double:"
+ask num
+show "Doubled:"
+show num * 2

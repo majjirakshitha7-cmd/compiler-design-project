@@ -1,0 +1,8 @@
+$ Test typeof feature
+def age = 25
+def name = "Alice"
+def flag = yes
+
+show typeof(age)
+show typeof(name)
+show typeof(flag)

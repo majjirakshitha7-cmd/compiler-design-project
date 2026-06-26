@@ -1,0 +1,12 @@
+$ factorial program in CodeOn
+$ enter a number and get its factorial
+$ example: 5! = 120
+
+show "Enter a number:"
+def num = 0
+ask num
+def fact = 1
+loop i from 1 to num {
+    fact = fact * i
+}
+show "Factorial = {fact}"

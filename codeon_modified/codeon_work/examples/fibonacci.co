@@ -1,0 +1,13 @@
+$ fibonacci using task (function) in CodeOn
+
+task fib(n) {
+    when (n <= 1) {
+        give back n
+    }
+    give back fib(n - 1) + fib(n - 2)
+}
+
+show "Fibonacci numbers:"
+loop i from 0 to 9 {
+    show fib(i)
+}

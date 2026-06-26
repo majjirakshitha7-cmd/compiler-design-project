@@ -1,0 +1,26 @@
+$ loops and conditions example
+$ fizzbuzz is a classic program
+
+show "FizzBuzz from 1 to 15:"
+loop i from 1 to 15 {
+    when (i % 3 == 0) {
+        show "Fizz"
+    }
+    when (i % 5 == 0) {
+        show "Buzz"
+    }
+    when (i % 3 != 0) {
+        when (i % 5 != 0) {
+            show i
+        }
+    }
+}
+
+$ countdown using while
+show "Countdown:"
+def c = 5
+while (c > 0) {
+    show c
+    c = c - 1
+}
+show "Done!"

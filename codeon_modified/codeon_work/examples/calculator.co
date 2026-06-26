@@ -1,0 +1,23 @@
+$ simple calculator using tasks
+
+task add(a, b) {
+    give back a + b
+}
+
+task subtract(a, b) {
+    give back a - b
+}
+
+task multiply(a, b) {
+    give back a * b
+}
+
+$ test the calculator
+show "5 + 3 ="
+show add(5, 3)
+
+show "10 - 4 ="
+show subtract(10, 4)
+
+show "6 x 7 ="
+show multiply(6, 7)

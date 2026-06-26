@@ -1,0 +1,6 @@
+$ hello world program in CodeOn
+$ the $ symbol is used for comments in our language
+
+def name = "CodeOn"
+show "Hello World!"
+show "Welcome to CodeOn language"
